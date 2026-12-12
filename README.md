@@ -29,10 +29,10 @@ In the project's `AGENTS.md`, identify which modules apply and ask coding agents
 
 ## Updating rules
 
-Edit and review the canonical file here, commit and push the change, then update each project's submodule reference when ready:
+Edit and review the canonical files here, then commit and push them. From this repository, update all local project references with:
 
 ```powershell
-git -C <project> submodule update --remote .sweetmesoft-rules
+.\update-all-projects.ps1
 ```
 
-A project stays pinned to its recorded version until its submodule reference is updated. Clone projects with `--recurse-submodules` to fetch the rule files.
+The script pulls the central repository and updates each project's submodule reference. It leaves project changes uncommitted so each project can be reviewed before publishing. Clone projects with `--recurse-submodules` to fetch the rule files.
