@@ -1,6 +1,6 @@
 # SweetMeSoft Engineering Rules
 
-Canonical source for the engineering guidance used across SweetMeSoft projects.
+Canonical source for engineering guidance used across SweetMeSoft projects.
 
 ## Rule modules
 
@@ -19,20 +19,15 @@ Apply only the modules relevant to the project and files being changed. Project-
 
 ## Use in a project
 
-Add this repository as a Git submodule:
+Add this repository as a Git submodule at `.sweetmesoft-rules`. In the project's `AGENTS.md`, identify the applicable modules and ask coding agents to read them before editing. Keep project-specific instructions in the project repository.
+
+## Update rules in a project
+
+After pushing a rules change to `main`, run these commands in each project:
 
 ```powershell
-git submodule add https://github.com/SweetMeSoft/EngineeringRules.git .sweetmesoft-rules
+git pull
+git submodule update --remote -- .sweetmesoft-rules
 ```
 
-In the project's `AGENTS.md`, identify which modules apply and ask coding agents to read those files before editing. Avoid copying the rule text into project repositories.
-
-## Updating rules
-
-Edit and review the canonical files here, then commit and push them. From this repository, update all local project references with:
-
-```powershell
-.\update-all-projects.ps1
-```
-
-The script pulls the central repository and updates each project's submodule reference. It leaves project changes uncommitted so each project can be reviewed before publishing. Clone projects with `--recurse-submodules` to fetch the rule files.
+The second command checks out the latest rules locally. The project will show the submodule pointer as modified; leave it uncommitted unless you intend to publish that version for everyone using the project.
