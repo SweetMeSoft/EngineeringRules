@@ -14,6 +14,7 @@ Canonical source for engineering guidance used across SweetMeSoft projects.
 | `angular-rules.md` | Editing an Angular frontend |
 | `angular-translation-rules.md` | Editing Angular translation resources |
 | `readme-rules.md` | Editing a project README |
+| `git-rules.md` | Preparing or creating Git commits |
 
 Apply only the modules relevant to the project and files being changed. Project-specific instructions may add detail; resolve conflicts in favor of the more specific project guidance unless it would violate company policy.
 

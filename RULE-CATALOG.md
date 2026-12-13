@@ -1,6 +1,6 @@
 # Rule catalog
 
-These files were imported from the SweetMeSoft Drive `Documentación/Rules` folder and retain their original text and front matter.
+The first eight modules were imported from the SweetMeSoft Drive `Documentación/Rules` folder and retain their original text and front matter. `git-rules.md` codifies the general Antigravity Git commit instructions for use across agents.
 
 - `dotnet-backend-rules.md`
 - `mobile-kmp-rules.md`
@@ -10,5 +10,6 @@ These files were imported from the SweetMeSoft Drive `Documentación/Rules` fold
 - `angular-translation-rules.md`
 - `angular-rules.md`
 - `firestore-rules.md`
+- `git-rules.md`
 
 The separate PDF `Manual Politicas Internas SweetMeSoft` remains in Drive; it is a corporate policy document rather than a project coding rule.
