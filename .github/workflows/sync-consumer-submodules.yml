@@ -1,0 +1,25 @@
+name: Open shared-rules update PRs
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  update-consumers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Update consumer submodule pointers and open PRs
+        env:
+          RULES_COMMIT_SHA: ${{ github.sha }}
+          RULES_SYNC_TOKEN_SWEETMESOFT: ${{ secrets.RULES_SYNC_TOKEN_SWEETMESOFT }}
+          RULES_SYNC_TOKEN_ERICKVELASCO11: ${{ secrets.RULES_SYNC_TOKEN_ERICKVELASCO11 }}
+          RULES_SYNC_TOKEN_TECNOCOMINGENIERIA: ${{ secrets.RULES_SYNC_TOKEN_TECNOCOMINGENIERIA }}
+          RULES_SYNC_TOKEN_CTCMAINTENANCE: ${{ secrets.RULES_SYNC_TOKEN_CTCMAINTENANCE }}
+          GITHUB_RUN_ID: ${{ github.run_id }}
+          GITHUB_RUN_ATTEMPT: ${{ github.run_attempt }}
+        run: node .github/scripts/create-submodule-update-prs.mjs

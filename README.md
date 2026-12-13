@@ -29,10 +29,10 @@ In the project's `AGENTS.md`, identify which modules apply and ask coding agents
 
 ## Updating rules
 
-Edit and review the canonical files here, then commit and push them. From this repository, update all local project references with:
+Edit and review the canonical files under `rules/`, then commit and push them to `main`. The GitHub Actions workflow opens a pull request in each listed consumer repository to advance its `.sweetmesoft-rules` submodule pointer. It skips repositories whose default branch does not yet contain that submodule or is already current.
 
-```powershell
-.\update-all-projects.ps1
-```
+The consumer list is maintained in `consumers.json`. To add a project, add its GitHub owner and repository name there after the project has the `.sweetmesoft-rules` submodule on its default branch.
 
-The script pulls the central repository and updates each project's submodule reference. It leaves project changes uncommitted so each project can be reviewed before publishing. Clone projects with `--recurse-submodules` to fetch the rule files.
+The workflow requires fine-grained GitHub tokens stored as Actions repository secrets in `EngineeringRules`: `RULES_SYNC_TOKEN_SWEETMESOFT`, `RULES_SYNC_TOKEN_ERICKVELASCO11`, `RULES_SYNC_TOKEN_TECNOCOMINGENIERIA`, and `RULES_SYNC_TOKEN_CTCMAINTENANCE`. Each token must be limited to the listed consumer repositories under that owner, with `Contents: read and write` and `Pull requests: read and write`. No editor or local script is involved. Review and merge each generated PR to publish the new submodule pointer in that project.
+
+New project clones should use `git clone --recurse-submodules` to fetch the rule files.
