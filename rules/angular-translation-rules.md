@@ -7,6 +7,8 @@ globs: Frontend/**/*.*
 
 # Translation Structure
 
+For frontend behavior or UI changes related to translations (such as forms, language selectors, or document metadata), also follow `modern-web-guidance.md`.
+
 Translations are stored in JSON files under:
 
 - `{src_path}/assets/i18n/{module}/{language}.json`

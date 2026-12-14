@@ -13,10 +13,15 @@ Canonical source for engineering guidance used across SweetMeSoft projects.
 | `firebase-functions-rules.md` | Editing Firebase Cloud Functions or seed scripts |
 | `angular-rules.md` | Editing an Angular frontend |
 | `angular-translation-rules.md` | Editing Angular translation resources |
+| `nextjs-rules.md` | Editing a Next.js frontend |
+| `astro-rules.md` | Editing an Astro frontend |
+| `modern-web-guidance.md` | Any frontend work involving HTML, CSS, browser APIs, accessibility, performance, or user interaction |
 | `readme-rules.md` | Editing a project README |
 | `git-rules.md` | Preparing or creating Git commits |
 
 Apply only the modules relevant to the project and files being changed. Project-specific instructions may add detail; resolve conflicts in favor of the more specific project guidance unless it would violate company policy.
+
+For frontend work, always apply `modern-web-guidance.md` together with the relevant framework module. This also applies to Angular work; framework-specific rules do not replace browser-platform guidance.
 
 ## Use in a project
 

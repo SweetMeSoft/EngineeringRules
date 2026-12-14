@@ -7,6 +7,8 @@ globs: Frontend/**/*.*
 
 # Frontend Project Rules
 
+For all UI, browser API, accessibility, and frontend performance work, also read and follow `modern-web-guidance.md`.
+
 ## Directory Structure
 - `public/assets` -> images
 - `src/app/` -> base project

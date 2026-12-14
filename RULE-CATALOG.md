@@ -9,6 +9,9 @@ The first eight modules were imported from the SweetMeSoft Drive `Documentación
 - `firebase-functions-rules.md`
 - `angular-translation-rules.md`
 - `angular-rules.md`
+- `modern-web-guidance.md`
+- `nextjs-rules.md`
+- `astro-rules.md`
 - `firestore-rules.md`
 - `git-rules.md`
 
