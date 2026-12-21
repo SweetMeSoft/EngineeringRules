@@ -21,6 +21,7 @@ Use these rules for Next.js applications. Also follow `modern-web-guidance.md` f
 - Use the project's established server data-fetching and mutation patterns. Before changing caching, revalidation, streaming, or rendering behavior, verify the installed Next.js version's current documentation and make the intended freshness and privacy behavior explicit.
 - Choose Route Handlers, Server Actions/Functions, or existing API endpoints according to the project's architecture and current framework guidance. Validate untrusted input and enforce authorization on the server for every protected operation.
 - Use Next.js navigation and image/font facilities where they fit the task and existing project conventions. Set meaningful page metadata using the router's supported conventions.
+- Standardize dialogs and form controls across pages: use a shared dialog/alert service or accessible dialog/drawer primitive (`role="dialog"`, `aria-modal="true"`, focus trap, Escape handling) instead of ad-hoc `<div className="fixed inset-0">` modal overlays, and use standardized shared form field components instead of mixing inconsistent raw `<input>`/`<textarea>`/`<select>` markup across views.
 - Represent loading, empty, success, and error states deliberately. Preserve accessible semantics, keyboard use, and responsive behavior; apply Modern Web Guidance for the relevant browser patterns.
 
 ## Documentation

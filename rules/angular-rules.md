@@ -3,7 +3,7 @@ trigger: glob
 globs: Frontend/**/*.*
 ---
 
-## Version: 1.01
+## Version: 1.02
 
 # Frontend Project Rules
 
@@ -28,12 +28,12 @@ For all UI, browser API, accessibility, and frontend performance work, also read
 - Avoid custom CSS.
 - Use Lucide icons for Standalone components.
 - Use `p-select` instead for dropdown functionality.
-- Use `p-floatLabel` for input fields with `variant="in"`.
+- Use `p-floatLabel` (`variant="in"`) with PrimeNG input directives (`pInputText`, `pTextarea`, `p-select`) across all form inputs and filters; never mix raw unstyled/custom HTML inputs across pages.
 - Use `p` components from primeNG library.
+- Use `CoreDialogService` for confirmation/alert prompts and PrimeNG `<p-dialog>` or `<p-drawer>` for structured form modals/drawers; never build ad-hoc raw `<div class="fixed inset-0">` modal overlays.
 - Use `cachedImage` pipe for image loading. (Note: Currently a structural placeholder returning the URL directly; designed to be extended to implement client-side caching of static assets using CacheStorage, Service Workers, or blob loading as needed).
 - Use `BaseApiService` for all HTTP services to ensure consistent authentication and URL handling.
-- Use `CoreDialogService` for all modal interactions to ensure consistent behavior and styling.
-- For translations check `translations_rules.md`.
+- For translations check `angular-translation-rules.md`.
 
 ## Code Organization
 - Follow Angular style guide conventions.
