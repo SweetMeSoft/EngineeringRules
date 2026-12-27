@@ -8,6 +8,7 @@ Canonical source for engineering guidance used across SweetMeSoft projects.
 | --- | --- |
 | `dotnet-backend-rules.md` | Editing a .NET backend |
 | `mobile-kmp-rules.md` | Editing a Kotlin Multiplatform mobile app |
+| `mobile-store-release-rules.md` | Preparing or publishing a `MobileApp` release to Google Play or the App Store |
 | `sql-database-rules.md` | Designing SQL schemas or EF Core data access |
 | `firestore-rules.md` | Designing Firestore collections or queries |
 | `firebase-functions-rules.md` | Editing Firebase Cloud Functions or seed scripts |

@@ -1,9 +1,10 @@
 # Rule catalog
 
-The first eight modules were imported from the SweetMeSoft Drive `Documentación/Rules` folder and retain their original text and front matter. `git-rules.md` codifies the general Antigravity Git commit instructions for use across agents. `credentials-rules.md` defines how SweetMeSoft projects store and handle secrets with Infisical.
+The first eight modules were imported from the SweetMeSoft Drive `Documentación/Rules` folder and retain their original text and front matter. `git-rules.md` codifies the general Antigravity Git commit instructions for use across agents. `credentials-rules.md` defines how SweetMeSoft projects store and handle secrets with Infisical. `mobile-store-release-rules.md` defines how projects with a `MobileApp` publish to Google Play and the App Store.
 
 - `dotnet-backend-rules.md`
 - `mobile-kmp-rules.md`
+- `mobile-store-release-rules.md`
 - `sql-database-rules.md`
 - `readme-rules.md`
 - `firebase-functions-rules.md`
