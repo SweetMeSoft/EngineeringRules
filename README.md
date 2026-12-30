@@ -18,12 +18,12 @@ Canonical source for engineering guidance used across SweetMeSoft projects.
 | `astro-rules.md` | Editing an Astro frontend |
 | `modern-web-guidance.md` | Any frontend work involving HTML, CSS, browser APIs, accessibility, performance, or user interaction |
 | `readme-rules.md` | Editing a project README |
-| `git-rules.md` | Preparing or creating Git commits |
+| `git-rules.md` | Any work that changes files; it defines when and how to commit |
 | `credentials-rules.md` | Any work that adds, reads, stores, rotates, or handles credentials and secrets |
 
 Apply only the modules relevant to the project and files being changed. Project-specific instructions may add detail; resolve conflicts in favor of the more specific project guidance unless it would violate company policy.
 
-Always apply `credentials-rules.md` in every project, whatever files are being changed.
+Always apply `credentials-rules.md` and `git-rules.md` in every project, whatever files are being changed.
 
 For frontend work, always apply `modern-web-guidance.md` together with the relevant framework module. This also applies to Angular work; framework-specific rules do not replace browser-platform guidance.
 

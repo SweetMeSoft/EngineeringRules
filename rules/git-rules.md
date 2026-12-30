@@ -6,13 +6,14 @@ trigger: manual
 
 ## Staging and commit safety
 
-- Do not stage, unstage, reset, or remove files from the Git index. Do not use `git add`, `git reset`, or `git rm` to change staging unless Erick explicitly asks.
-- Create a commit only when Erick explicitly requests one.
-- When asked to commit, commit only the changes already staged by Erick.
+- Commit each advance as soon as it is finished and checked, without waiting for Erick to ask. The history must show how the work progressed.
+- Make one commit per topic. Stage by path only the files of that topic, and leave out changes made by Erick or by other sessions.
+- Do not unstage, reset, or remove files that Erick staged. If the index already holds his changes, commit only your own paths with `git commit -- <paths>`.
+- Do not use `git reset` or `git rm` to change staging unless Erick explicitly asks.
 
 ## Review staged changes
 
-Before creating an explicitly requested commit, inspect both `git diff --cached` and `git diff --cached --summary`.
+Before creating a commit, inspect both `git diff --cached` and `git diff --cached --summary`.
 Analyze the staged changes in detail, including additions and deletions. Do not alter the index while reviewing.
 
 ## Commit message
